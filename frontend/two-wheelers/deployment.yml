@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: two-wheelers
-        image: 841176798314.dkr.ecr.us-east-1.amazonaws.com/shopping-site-two-wheelers:fe8f0d29bed0edfade8922d00b8e0f02ae8e31e6
+        image: 841176798314.dkr.ecr.us-east-1.amazonaws.com/shopping-site-two-wheelers:9b7de987b5f25fcb3d64e4a5f886313ef8790172
         ports:
         - containerPort: 80
 ---
