@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: auto
-        image: 313476888052.dkr.ecr.us-east-1.amazonaws.com/shopping-site-auto:e8c8cb7c09334d2c46c973d17eabbd54e6c24bca
+        image: 841176798314.dkr.ecr.us-east-1.amazonaws.com/shopping-site-auto:fe8f0d29bed0edfade8922d00b8e0f02ae8e31e6
         ports:
         - containerPort: 80
 ---
