@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: mobiles
-        image: 767398113745.dkr.ecr.us-east-1.amazonaws.com/shopping-site-mobiles:7be5d269d2884232b6fa6cd29a92727d2b92a8fa
+        image: 767398113745.dkr.ecr.us-east-1.amazonaws.com/shopping-site-mobiles:cf13b0509900d74c2f10610f029de97f4f29318b
         ports:
         - containerPort: 80
 ---
