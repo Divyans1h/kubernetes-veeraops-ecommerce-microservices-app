@@ -1,3 +1,4 @@
+
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
@@ -6,9 +7,16 @@ metadata:
     kubernetes.io/ingress.class: nginx
 spec:
   rules:
-    - host:
-      http:
+    - http:
         paths:
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: backend-service
+                port:
+                  number: 80
+
           - path: /
             pathType: Prefix
             backend:
@@ -16,14 +24,6 @@ spec:
                 name: main-service
                 port:
                   number: 80
-            
-      - path: /api
-        pathType: Prefix
-        backend:
-          service:
-            name: backend-service
-            port:
-              number: 80
 
           - path: /appliances
             pathType: Prefix
@@ -168,3 +168,4 @@ spec:
                 name: two-wheelers-service
                 port:
                   number: 80
+
